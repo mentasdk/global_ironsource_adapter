@@ -45,7 +45,7 @@
 }
 
 - (NSString *) adapterVersion {
-   return @"1.0.01";
+   return @"1.0.04";
 }
 
 @end

@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
     s.name             = 'ISVlionCustomAdapter'
-    s.version          = '1.0.03'
+    s.version          = '1.0.04'
     s.summary          = 'ISVlionCustomAdapter.podspec.'
     s.description      = 'This is the ISVlionCustomAdapter.podspec. Please proceed to https://www.mentamob.com for more information.'
     s.homepage         = 'https://github.com/mentasdk/global_ironsource_adapter.git'
@@ -16,10 +16,10 @@ Pod::Spec.new do |s|
   
     s.source_files = 'ISVlionCustomAdapter/**/*'
 
-    s.dependency 'MentaBaseGlobal',         '~> 1.0.25'
-    s.dependency 'MentaMediationGlobal',    '~> 1.0.25'
-    s.dependency 'MentaVlionGlobal',        '~> 1.0.25'
-    s.dependency 'MentaVlionGlobalAdapter', '~> 1.0.25'
+    s.dependency 'MentaBaseGlobal',         '~> 1.0.39'
+    s.dependency 'MentaMediationGlobal',    '~> 1.0.39'
+    s.dependency 'MentaVlionGlobal',        '~> 1.0.39'
+    s.dependency 'MentaVlionGlobalAdapter', '~> 1.0.39'
     s.dependency 'IronSourceSDK'
   
   end
